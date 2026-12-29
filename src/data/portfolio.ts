@@ -6,7 +6,7 @@ export const profile = {
   phone: '+201066768420',
   github: 'https://github.com/ahmedadel977',
   linkedin: 'https://www.linkedin.com/in/ahmed-alqenawy-028129382',
-  cv: '/documents/Ahmed_Adel_Alqenawy_CV.pdf',
+  cv: '/documents/Ahmed_Adel_Alqenawy_NET_Backend_CV3.pdf',
   summary: 'Computer Science student specializing in backend development with C# and ASP.NET Core. I build REST APIs and backend systems with Clean Architecture, CQRS, Entity Framework Core, and SQL Server, with hands-on work in security, caching, background processing, real-time communication, testing, and containerized deployment.',
 }
 
